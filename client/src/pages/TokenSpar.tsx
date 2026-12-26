@@ -52,7 +52,7 @@ const tokenTricks: TokenTrick[] = [
     impact: "hoch",
     setupTime: "5 Sekunden",
     savings: "~60% weniger Kosten",
-    description: "Opus 4.7 fürs Planen, Sonnet 4.6 fürs Coden. Opus verbrennt Tokens wie verrückt — Sonnet reicht für 95% der Aufgaben.",
+    description: "Opus fürs Planen, Sonnet fürs Coden. Opus verbrennt Tokens wie verrückt — Sonnet reicht für 95% der Aufgaben.",
     command: "/opusplan",
   },
   {
@@ -165,12 +165,12 @@ const tokenTricks: TokenTrick[] = [
   },
   {
     id: 13,
-    name: "Kimi K2.6 — 5x günstigeres Modell",
+    name: "Kimi K2.6 — 3-4x günstigeres Modell",
     category: "modell",
     impact: "sehr hoch",
     setupTime: "5 Minuten",
-    savings: "5x Input, 6x Output günstiger",
-    description: "Moonshot AI: $0.60/M Input, $2.50/M Output vs. Sonnet $3.00/M Input, $15.00/M Output. Vergleichbare Coding-Performance.",
+    savings: "3x Input, 4x Output günstiger",
+    description: "Moonshot AI: $0.60/M Input, $2.50/M Output vs. Claude Sonnet 5 $2.00/M Input, $10.00/M Output. Vergleichbare Coding-Performance.",
     command: "export ANTHROPIC_BASE_URL=\"https://api.atlascloud.ai\"\nexport ANTHROPIC_MODEL=\"moonshot/kimi-k2.6\"",
     warning: "Alternatives Modell, nicht Anthropic. Bei komplexen Architekturfragen schwächer.",
   },
@@ -186,36 +186,56 @@ interface ModelPricing {
   bestFor: string;
 }
 
+/**
+ * Modellnamen als Konstanten, weil sie an mehreren Stellen als Lookup-Schlüssel
+ * dienen (Default-Auswahl, Einspar-Karten). Freitext-Strings waren hier eine
+ * Fehlerquelle: ein umbenanntes Modell brach die Auswahl still.
+ */
+const MODEL_FABLE = "Claude Fable 5.1";
+const MODEL_OPUS = "Claude Opus 5";
+const MODEL_SONNET = "Claude Sonnet 5";
+const MODEL_HAIKU = "Claude Haiku 4.5";
+const MODEL_KIMI = "Kimi K2.6 (Moonshot)";
+
 const modelPricing: ModelPricing[] = [
   {
-    name: "Claude Opus 4.7",
-    inputPrice: 15.0,
-    outputPrice: 75.0,
-    thinkingPrice: 75.0,
+    name: MODEL_FABLE,
+    inputPrice: 10.0,
+    outputPrice: 50.0,
+    thinkingPrice: 50.0,
+    speed: "Langsam",
+    quality: "Maximal",
+    bestFor: "Härteste Reasoning-Aufgaben, lange autonome Läufe",
+  },
+  {
+    name: MODEL_OPUS,
+    inputPrice: 5.0,
+    outputPrice: 25.0,
+    thinkingPrice: 25.0,
     speed: "Langsam",
     quality: "Höchste",
     bestFor: "Architektur, komplexe Planung",
   },
   {
-    name: "Claude Sonnet 4.6",
-    inputPrice: 3.0,
-    outputPrice: 15.0,
-    thinkingPrice: 15.0,
+    name: MODEL_SONNET,
+    inputPrice: 2.0,
+    outputPrice: 10.0,
+    thinkingPrice: 10.0,
     speed: "Schnell",
     quality: "Sehr hoch",
     bestFor: "95% aller Coding-Tasks",
   },
   {
-    name: "Claude Haiku 3.5",
-    inputPrice: 0.8,
-    outputPrice: 4.0,
-    thinkingPrice: 4.0,
+    name: MODEL_HAIKU,
+    inputPrice: 1.0,
+    outputPrice: 5.0,
+    thinkingPrice: 5.0,
     speed: "Sehr schnell",
     quality: "Gut",
     bestFor: "Sub-Agents, einfache Tasks",
   },
   {
-    name: "Kimi K2.6 (Moonshot)",
+    name: MODEL_KIMI,
     inputPrice: 0.6,
     outputPrice: 2.5,
     thinkingPrice: 2.5,
@@ -224,6 +244,49 @@ const modelPricing: ModelPricing[] = [
     bestFor: "Lange Sessions, Kosten-sensitiv",
   },
 ];
+
+/**
+ * Preisstand + Quellen.
+ *
+ * Die Werte in `modelPricing` sind statisch gepflegt. Ohne sichtbares Datum
+ * und Quellenangabe kann ein Leser nicht einschätzen, wie alt sie sind — und
+ * Modellpreise ändern sich mehrmals im Jahr. Genau daraus entstehen falsche
+ * Budget-Entscheidungen, deshalb wird beides am Rechner und an der
+ * Vergleichstabelle ausgewiesen.
+ *
+ * WICHTIG beim Aktualisieren: dieses Datum gemeinsam mit den Preisen in
+ * `modelPricing` anfassen, sonst behauptet die Seite eine Aktualität, die die
+ * Zahlen nicht haben.
+ */
+const PRICE_AS_OF = "10. September 2026";
+
+const PRICE_SOURCES = [
+  { label: "Anthropic Pricing", url: "https://platform.claude.com/docs/en/about-claude/pricing" },
+  { label: "Moonshot AI (Kimi)", url: "https://platform.moonshot.ai" },
+];
+
+function PriceDisclosure({ className = "" }: { className?: string }) {
+  return (
+    <p className={`text-[10px] leading-relaxed text-muted-foreground ${className}`}>
+      Preisstand: {PRICE_AS_OF} · Listenpreise in USD pro 1 Mio. Tokens, ohne Caching-,
+      Batch- oder Volumenrabatte. Kimi K2.6 ist kein Anthropic-Modell — Preis laut Anbieter. Modellpreise ändern sich mehrmals im Jahr — vor
+      Budget-Entscheidungen bitte an der Quelle gegenprüfen:{" "}
+      {PRICE_SOURCES.map((source, i) => (
+        <span key={source.url}>
+          {i > 0 && " · "}
+          <a
+            href={source.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline hover:text-foreground"
+          >
+            {source.label}
+          </a>
+        </span>
+      ))}
+    </p>
+  );
+}
 
 /* ------------------------------------------------------------------ */
 /*  Mein Setup Checklist Data                                          */
@@ -250,7 +313,7 @@ const setupItems: SetupItem[] = [
   { id: "setup-caveman", name: "Caveman installieren", category: "plugin", difficulty: "mittel", description: "65-75% weniger Output-Tokens" },
   { id: "setup-claudemem", name: "claude-mem installieren", category: "plugin", difficulty: "mittel", description: "Persistent Memory über Sessions" },
   { id: "setup-markitdown", name: "MarkItDown für PDFs nutzen", category: "workflow", difficulty: "einfach", description: "10-20x token-effizienter als PDF" },
-  { id: "setup-kimi", name: "Kimi K2.6 einrichten", category: "modell", difficulty: "fortgeschritten", description: "5x günstiger für lange Sessions" },
+  { id: "setup-kimi", name: "Kimi K2.6 einrichten", category: "modell", difficulty: "fortgeschritten", description: "3-4x günstiger für lange Sessions" },
 ];
 
 const SETUP_STORAGE_KEY = "token-spar-mein-setup";
@@ -354,12 +417,14 @@ function TrickCard({ trick }: { trick: TokenTrick }) {
 export default function TokenSpar() {
   const [sessionTokens, setSessionTokens] = useState(500000);
   const [sessionsPerDay, setSessionsPerDay] = useState(3);
-  const [selectedModel, setSelectedModel] = useState("Claude Sonnet 4.6");
+  const [selectedModel, setSelectedModel] = useState(MODEL_SONNET);
   const [outputRatio, setOutputRatio] = useState(0.3); // 30% output tokens
   const { checked: setupChecked, toggle: setupToggle, reset: setupReset, completedCount: setupCompleted } = useSetupChecklist();
 
   const selectedModelData = useMemo(
-    () => modelPricing.find((m) => m.name === selectedModel) || modelPricing[1],
+    () => modelPricing.find((m) => m.name === selectedModel) ??
+      modelPricing.find((m) => m.name === MODEL_SONNET) ??
+      modelPricing[0],
     [selectedModel]
   );
 
@@ -380,6 +445,19 @@ export default function TokenSpar() {
       };
     });
   }, [sessionTokens, sessionsPerDay, outputRatio]);
+
+  /**
+   * Ersparnis zwischen zwei Modellen — per Namen statt per Array-Index.
+   * Vorher hingen die Einspar-Karten an festen Positionen ([0] Opus, [1] Sonnet,
+   * [3] Kimi). Ein neues Modell an der richtigen Stelle der Preisliste hätte
+   * sie still falsch rechnen lassen, ohne dass irgendetwas bricht.
+   */
+  const savingsBetween = (fromName: string, toName: string) => {
+    const from = costCalculation.find((m) => m.name === fromName);
+    const to = costCalculation.find((m) => m.name === toName);
+    if (!from || !to || from.monthlyCost <= 0) return "—";
+    return `-${((1 - to.monthlyCost / from.monthlyCost) * 100).toFixed(0)}%`;
+  };
 
   const categories = [
     { key: "slash-command", label: "Slash Commands", count: tokenTricks.filter(t => t.category === "slash-command").length },
@@ -515,6 +593,7 @@ export default function TokenSpar() {
                 <p className="text-[10px] text-muted-foreground">
                   Berechnung: (Input-Tokens × Input-Preis + Output-Tokens × Output-Preis) × Sessions × 22 Arbeitstage
                 </p>
+                <PriceDisclosure className="mt-2" />
               </div>
             </div>
 
@@ -582,29 +661,29 @@ export default function TokenSpar() {
                   <TrendingDown className="w-4 h-4 text-[var(--color-sage-deep)] dark:text-green-400" />
                   <span className="text-sm font-semibold text-foreground">Einspar-Potenzial</span>
                 </div>
-                <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
+                <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
+                  <div>
+                    <p className="text-[10px] text-muted-foreground">Fable → Opus</p>
+                    <p className="text-sm font-bold text-[var(--color-sage-deep)] dark:text-green-400">
+                      {savingsBetween(MODEL_FABLE, MODEL_OPUS)}
+                    </p>
+                  </div>
                   <div>
                     <p className="text-[10px] text-muted-foreground">Opus → Sonnet</p>
                     <p className="text-sm font-bold text-[var(--color-sage-deep)] dark:text-green-400">
-                      {costCalculation.length >= 2
-                        ? `-${((1 - costCalculation[1].monthlyCost / costCalculation[0].monthlyCost) * 100).toFixed(0)}%`
-                        : "—"}
+                      {savingsBetween(MODEL_OPUS, MODEL_SONNET)}
                     </p>
                   </div>
                   <div>
                     <p className="text-[10px] text-muted-foreground">Opus → Kimi K2.6</p>
                     <p className="text-sm font-bold text-[var(--color-sage-deep)] dark:text-green-400">
-                      {costCalculation.length >= 4
-                        ? `-${((1 - costCalculation[3].monthlyCost / costCalculation[0].monthlyCost) * 100).toFixed(0)}%`
-                        : "—"}
+                      {savingsBetween(MODEL_OPUS, MODEL_KIMI)}
                     </p>
                   </div>
                   <div>
                     <p className="text-[10px] text-muted-foreground">Sonnet → Kimi K2.6</p>
                     <p className="text-sm font-bold text-[var(--color-sage-deep)] dark:text-green-400">
-                      {costCalculation.length >= 4
-                        ? `-${((1 - costCalculation[3].monthlyCost / costCalculation[1].monthlyCost) * 100).toFixed(0)}%`
-                        : "—"}
+                      {savingsBetween(MODEL_SONNET, MODEL_KIMI)}
                     </p>
                   </div>
                 </div>
@@ -716,6 +795,8 @@ export default function TokenSpar() {
             </div>
           </div>
 
+          <PriceDisclosure className="mt-3" />
+
           {/* Recommendation Box */}
           <div className="mt-6 p-5 rounded-xl border border-[var(--color-sage)]/30 bg-[var(--color-sage)]/5 dark:bg-green-950/20">
             <h3 className="font-semibold text-foreground mb-3 flex items-center gap-2">
@@ -723,9 +804,10 @@ export default function TokenSpar() {
               Empfohlene Strategie
             </h3>
             <div className="space-y-2 text-sm text-muted-foreground">
-              <p><strong className="text-foreground">Für Planung:</strong> Opus 4.7 via /opusplan (automatisch)</p>
-              <p><strong className="text-foreground">Für 95% des Codens:</strong> Sonnet 4.6 (Standard)</p>
-              <p><strong className="text-foreground">Für Sub-Agents:</strong> Haiku 3.5 (CLAUDE_CODE_SUBAGENT_MODEL: haiku)</p>
+              <p><strong className="text-foreground">Für die härtesten Aufgaben:</strong> Claude Fable 5.1 — teuerste Stufe, gezielt einsetzen</p>
+              <p><strong className="text-foreground">Für Planung:</strong> Claude Opus 5 via /opusplan (automatisch)</p>
+              <p><strong className="text-foreground">Für 95% des Codens:</strong> Claude Sonnet 5 (Standard)</p>
+              <p><strong className="text-foreground">Für Sub-Agents:</strong> Claude Haiku 4.5 (CLAUDE_CODE_SUBAGENT_MODEL: haiku)</p>
               <p><strong className="text-foreground">Für lange Budget-Sessions:</strong> Kimi K2.6 via Atlas Cloud</p>
               <p className="pt-2 text-xs border-t border-border mt-3">
                 Kombiniert mit /compact, /clear, Caveman und CLAUDE.md-Optimierung erreichst du <strong className="text-[var(--color-sage-deep)] dark:text-green-400">70-80% Kosten-Reduktion</strong> gegenüber reinem Opus-Betrieb.

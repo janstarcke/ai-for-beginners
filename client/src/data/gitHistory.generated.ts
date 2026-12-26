@@ -11,9 +11,170 @@ export interface GitCommit {
   files: string[];
 }
 
-export const gitHistoryGeneratedAt = "2026-07-02T20:32:25.884Z";
+export const gitHistoryGeneratedAt = "2026-11-09T19:28:54.688Z";
 
 export const gitHistory: GitCommit[] = [
+  {
+    "hash": "24582acaf5173199bb3bb78c046a5da61759c7bb",
+    "shortHash": "24582ac",
+    "date": "2026-11-09T20:28:34+01:00",
+    "author": "janstarcke",
+    "subject": "feat(content): /ki-alltag – 5 neue Karten vom 09.11.2026 (Tages-PR 3)",
+    "files": [
+      "client/src/data/kiAlltag.ts"
+    ]
+  },
+  {
+    "hash": "7c78b7397bc8387d9a32aaa7bd5b98b12642955b",
+    "shortHash": "7c78b73",
+    "date": "2026-11-06T21:23:10+01:00",
+    "author": "janstarcke",
+    "subject": "/ki-alltag: 4 neue Karten vom 06.11.2026 (Tages-PR 2) (#80)",
+    "files": [
+      "client/src/data/importHistory.ts",
+      "client/src/data/kiAlltag.ts"
+    ]
+  },
+  {
+    "hash": "6dc2923676118a1959e5c9565ac1c60a57ac6157",
+    "shortHash": "6dc2923",
+    "date": "2026-11-05T19:38:51+01:00",
+    "author": "janstarcke",
+    "subject": "/ki-alltag: 4 neue Karten vom 05.11.2026 (Tages-PR 1) (#79)",
+    "files": [
+      "client/src/data/importHistory.ts",
+      "client/src/data/kiAlltag.ts"
+    ]
+  },
+  {
+    "hash": "2269e2dff8c104887e49c97279bf7335bba71cdd",
+    "shortHash": "2269e2d",
+    "date": "2026-10-28T19:37:07+01:00",
+    "author": "janstarcke",
+    "subject": "/ki-alltag: 2 neue Karten – Anti-Buddy-Prompt + Kürbis-Porträt (#78)",
+    "files": [
+      "client/src/data/importHistory.ts",
+      "client/src/data/kiAlltag.ts"
+    ]
+  },
+  {
+    "hash": "8d829d253ee0881388197ac050ff29de3e3af7d6",
+    "shortHash": "8d829d2",
+    "date": "2026-10-26T21:59:46+01:00",
+    "author": "janstarcke",
+    "subject": "Consumer-Rubrik /ki-alltag wieder eingeführt — 4 Start-Karten, Auswahlregel neu (#77)",
+    "files": [
+      "client/src/data/importHistory.ts",
+      "client/src/data/kiAlltag.ts"
+    ]
+  },
+  {
+    "hash": "3a4c8ff5c267bbe1df3fd086407f57c0e39478bb",
+    "shortHash": "3a4c8ff",
+    "date": "2026-10-02T10:50:23+02:00",
+    "author": "janstarcke",
+    "subject": "/ki-alltag leitet auf die Startseite um + Skill #122 zu den zwei Claude-Modi (#74)",
+    "files": [
+      "client/src/data/importHistory.ts",
+      "client/src/data/skills.ts"
+    ]
+  },
+  {
+    "hash": "06b32633da5d7feb2791aa2e3e8d6588b41c79f9",
+    "shortHash": "06b3263",
+    "date": "2026-09-21T21:23:04+02:00",
+    "author": "janstarcke",
+    "subject": "/ki-alltag abwickeln — 4 von 20 Karten als Skills übernommen (#73)",
+    "files": [
+      "client/src/data/importHistory.ts",
+      "client/src/data/kiAlltag.ts",
+      "client/src/data/skills.ts"
+    ]
+  },
+  {
+    "hash": "2df7e4c9ff2ad44bd763884b95b863bc2e8f03fd",
+    "shortHash": "2df7e4c",
+    "date": "2026-09-21T21:09:02+02:00",
+    "author": "janstarcke",
+    "subject": "TL;DR-Rotation (ccusage ersetzt Higgsfield) + Extends #10 und #20 (#72)",
+    "files": [
+      "client/src/data/importHistory.ts",
+      "client/src/data/skills.ts"
+    ]
+  },
+  {
+    "hash": "68d69f8a954e6ecfac23398ef41ffa523b0ae5de",
+    "shortHash": "68d69f8",
+    "date": "2026-09-15T14:51:14+02:00",
+    "author": "janstarcke",
+    "subject": "Quellen-Zusage auf /ki-alltag eingehalten + 3 von 11 Themen aus dem 14.09.-Paket (#71)",
+    "files": [
+      "client/src/data/importHistory.ts",
+      "client/src/data/kiAlltag.ts"
+    ]
+  },
+  {
+    "hash": "2bd3ab3f5becf5221503375c8b441ee33d693529",
+    "shortHash": "2bd3ab3",
+    "date": "2026-09-14T09:38:07+02:00",
+    "author": "janstarcke",
+    "subject": "Neue Seite /ki-alltag — Consumer-KI für Einsteiger (17 Themen, faktengeprüft) (#70)",
+    "files": [
+      "client/src/data/importHistory.ts",
+      "client/src/data/kiAlltag.ts"
+    ]
+  },
+  {
+    "hash": "1797ed2e3cb8e939e8e5484f644c925224e80290",
+    "shortHash": "1797ed2",
+    "date": "2026-09-13T20:13:56+02:00",
+    "author": "janstarcke",
+    "subject": "Skaile-Sweep: 9 neue Skills (#109–#117) (#69)",
+    "files": [
+      "client/src/data/importHistory.ts",
+      "client/src/data/skills.ts"
+    ]
+  },
+  {
+    "hash": "29172a6c8cc15e97c14f291bb2f03c974eb6ea90",
+    "shortHash": "29172a6",
+    "date": "2026-09-10T20:08:32+02:00",
+    "author": "janstarcke",
+    "subject": "Fable 5.1 im Token-Rechner, Einspar-Karten von Array-Indizes entkoppelt (#68)",
+    "files": [
+      "client/src/data/importHistory.ts"
+    ]
+  },
+  {
+    "hash": "c79eadf33746b777331788e549c57706f7a5b60c",
+    "shortHash": "c79eadf",
+    "date": "2026-09-10T16:00:28+02:00",
+    "author": "janstarcke",
+    "subject": "Preise gegen offizielle Quelle verifiziert, Preisstand auf heute (#67)",
+    "files": [
+      "client/src/data/importHistory.ts"
+    ]
+  },
+  {
+    "hash": "43dc8ce799a29ad3c5a568c2c393115e33646166",
+    "shortHash": "43dc8ce",
+    "date": "2026-09-10T11:20:32+02:00",
+    "author": "janstarcke",
+    "subject": "Modellpreise korrigiert: Opus war um Faktor 3 zu hoch (#66)",
+    "files": [
+      "client/src/data/importHistory.ts"
+    ]
+  },
+  {
+    "hash": "4e17057e16fa144522ab23362ab63a9015d38366",
+    "shortHash": "4e17057",
+    "date": "2026-09-10T11:11:20+02:00",
+    "author": "janstarcke",
+    "subject": "Externes Review: Datums-Drift, Badge-Overflow, Preisstand, Ranking-Methodik (#65)",
+    "files": [
+      "client/src/data/importHistory.ts"
+    ]
+  },
   {
     "hash": "c9d1988fba2f29f23c984ae5b1485473647a8d40",
     "shortHash": "c9d1988",

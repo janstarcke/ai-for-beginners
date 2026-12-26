@@ -6,7 +6,7 @@
 # Digest-Pinning protects against supply-chain tag-replacement attacks. Manual
 # refresh-procedure:
 #   curl -s "https://hub.docker.com/v2/repositories/library/node/tags/22-slim"   | jq -r .digest
-#   curl -s "https://hub.docker.com/v2/repositories/library/nginx/tags/alpine"   | jq -r .digest
+#   curl -s "https://hub.docker.com/v2/repositories/nginx/nginx-unprivileged/tags/alpine"   | jq -r .digest
 # Pflege-Empfehlung: monatlich, oder bei jedem Coolify-Redeploy.
 
 # --- Build-Stage ---------------------------------------------------------
@@ -22,8 +22,10 @@ RUN pnpm build
 # --- Runtime-Stage -------------------------------------------------------
 # nginx-unprivileged: master + worker laufen als UID 101 (nginx), nicht als
 # root. Audit #9-Rest. Listens on port 8080 by default (not 80) — non-root
-# user can't bind to privileged ports. Digest pinned 2026-05-14.
-FROM nginxinc/nginx-unprivileged:alpine@sha256:4c18337659c90a01627f2e152b7c89524521c82dcedb255dc83d3689642b0803
+# user can't bind to privileged ports. Digest pinned 2026-12-23.
+# The image moved from nginxinc/ to nginx/ on Docker Hub; the old namespace
+# receives no releases after 1.31.7.
+FROM nginx/nginx-unprivileged:1.31.11-alpine@sha256:7ed6972cf804e680256d3dabe6e60e74eb47ea5ca385e9bb82e49d534cc9d6c5
 LABEL org.opencontainers.image.title="ai-for-beginners" \
       org.opencontainers.image.description="Wissensdatenbank für Claude Code & Vibe Coding" \
       org.opencontainers.image.source="https://github.com/janstarcke/ai-for-beginners"
