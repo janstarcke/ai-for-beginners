@@ -45,6 +45,91 @@ export interface ImportEntry {
  */
 export const importHistory: ImportEntry[] = [
   {
+    commit: "24582ac",
+    title: "5 neue /ki-alltag-Karten vom 09.11.2026 (Tages-PR 3)",
+    type: "new",
+    categories: [],
+    newSkillIds: [],
+    extendedSkillIds: [],
+    sources: [
+      { kind: "manual", channel: "Tages-Recherche AI for Beginners (Chat), 09.11.2026" },
+      { kind: "web", channel: "FoneArena (Google Omni 1.2 Flash)", url: "https://www.fonearena.com/blog/496530/google-gemini-omni-1-2-flash.html" },
+      { kind: "web", channel: "DataNorth (Google Vids Gratis-Kontingent)", url: "https://datanorth.ai/news/google-vids-3-free-ai-videos-monthly" },
+      { kind: "web", channel: "Google Workspace Updates", url: "https://workspaceupdates.googleblog.com/2026/11/get-actionable-insights-with-gemini-in-Google-Forms.html" },
+      { kind: "web", channel: "ChatGPT Release Notes (GPT-Live-1.1)", url: "https://releases.sh/openai/chatgpt" },
+      { kind: "web", channel: "AI Prompt Library (CRAFT)", url: "https://www.aipromptlibrary.app/blog/chatgpt-prompt-cheat-sheet" },
+      { kind: "web", channel: "Threads @openloopnews", url: "https://www.threads.com/@openloopnews/post/DfgJ-MvDH8V" },
+    ],
+    notes:
+      "Dritter Tages-PR nach der Regeländerung vom 05.11.2026 (Tages-PR statt Wochen-PR). Alle 5 Karten stammen aus der Tages-Recherche vom 09.11. und wurden vom User dort ausdrücklich in den Korb gelegt („genau alle punke aufnehmen“). Google Vids (#15, News, 05.11.2026) mit dem Gratis-Kontingent (3 Clips/Monat) als Kern – Anschluss an die Omni-1.2-Lieferung vom 07.11., die nur Ultra/Pro kannte; Gemini Actionable Insights in Forms (#16, News, 05.11.2026) nur für Bezahl-Pläne, mit kostenloser CSV-Alternative als Kern der Karte; ChatGPT Voice GPT-Live-1.1 (#17, News, 15.10.2026) ehrlich als Oktober-Update gerahmt mit Abgrenzung zu GPT Live 1.0 (Juli); CRAFT-Formel (#18, Praxis) seit 27.10. für einen späteren Lauf notiert, jetzt fällig; Geschenkideen (#19, Praxis) als Community-Tipp gekennzeichnet (kleiner Threads-Account). Datumskorrekturen aus der Prüfung: GPT-Live-1.1 ist vom 15.10. (nicht 04.11.), der Geschenkideen-Post vom 08.11. (nicht 09.11.).",
+  },
+  {
+    commit: "b11d1f6",
+    title: "4 neue /ki-alltag-Karten vom 06.11.2026 (Tages-PR 2)",
+    type: "new",
+    categories: [],
+    newSkillIds: [],
+    extendedSkillIds: [],
+    sources: [
+      { kind: "manual", channel: "Tages-Recherche AI for Beginners (Chat), 06.11.2026" },
+      { kind: "web", channel: "Anthropic Help Center", url: "https://support.claude.com/en/articles/12138966-release-notes?hubs-post-cta=fr-blog-plain" },
+      { kind: "web", channel: "ShiftDelete", url: "https://shiftdelete.net/en/chatgpt-account-switching" },
+      { kind: "web", channel: "Instagram @stephcarvajalino", url: "https://www.instagram.com/p/DfYgMcEFOrO/" },
+      { kind: "web", channel: "Instagram @machmalmitki", url: "https://www.instagram.com/p/DfXo7wUjGJM/" },
+    ],
+    notes:
+      "Zweiter Tages-PR nach der Regeländerung vom 05.11.2026 (Tages-PR statt Wochen-PR). Alle 4 Karten stammen aus der Tages-Recherche vom 06.11. und wurden vom User dort ausdrücklich in den Korb gelegt. Personal Finance (#11, News, 05.11.2026) mit der deutschen CSV-Alternative als Kern der Karte, weil das Feature in DE nicht verfügbar ist; Konto-Umschaltung (#12, News, 30.10.2026); Vertiefungs-Prompt (#13, Praxis) und 5 Bild-Fehler (#14, Praxis) als Community-Tipps gekennzeichnet, beide Instagram-Beiträge direkt geöffnet und bestätigt. Nebenbei ein typografischer Fehler in Karte #7 (Anführungszeichen) mit korrigiert.",
+  },
+  {
+    commit: "872e2bb",
+    title: "4 neue /ki-alltag-Karten vom 05.11.2026 (Tages-PR 1)",
+    type: "new",
+    categories: [],
+    newSkillIds: [],
+    extendedSkillIds: [],
+    sources: [
+      { kind: "manual", channel: "Tages-Recherche AI for Beginners (Chat), 05.11.2026" },
+      { kind: "web", channel: "OpenAI Developer Community", url: "https://community.openai.com/t/images-upgraded-introducing-chatgpt-images-2-6/1412901/1" },
+      { kind: "web", channel: "Anthropic Hilfe", url: "https://support.claude.com/en/articles/12123587-import-and-export-your-memory-from-claude" },
+      { kind: "web", channel: "Digitale Profis", url: "https://tsecurity.de/de/4312056/ai-ki-nachrichten/der-wichtigste-ki-skill-2026-das-funktioniert-in-chatgpt-claude-gemini-und-fast-allen-chatbots/" },
+      { kind: "web", channel: "BlazeTrends (XDA Hands-on)", url: "https://blazetrends.com/gemini-replaces-gems-with-skills-on-nov-17-supports-claude-skillmd-files/" },
+      { kind: "web", channel: "AI Journal News", url: "https://www.aijournalnews.com/how-to-write-chatgpt-prompts/" },
+    ],
+    notes:
+      "Erster Tages-PR nach der Regeländerung vom 05.11.2026 (Jan: Tages-PR statt Wochen-PR, weil News im Wochentakt veralten). Alle 4 Karten stammen aus der Tages-Recherche vom 05.11. und wurden vom User dort ausdrücklich in den Korb gelegt. Images 2.6 (#7, News, 04.11.2026) mit GIFs und Referenzbildern per @Name; Claude Memory-Import/Export (#8, Praxis) mit Export-Prompt, Bereinigungs-Schritt und Prüf-Frage; Skill als Datei (#9, Praxis) fasst den Skill-Punkt vom 03.11. (Digitale Profis) und den Gemini-Upload vom 05.11. in EINER Karte zusammen, statt zwei Skill-Karten; Selbst-Check-Prompts (#10, Praxis) mit der 1-bis-10-Vorlage aus einem Community-Video, als solches gekennzeichnet. Die Kürbis-Karte #5 bleibt unverändert – ihre Altern-Prüfung nach Halloween ist offen und entscheidet der User separat.",
+  },
+  {
+    commit: "53080e7",
+    title: "2 neue /ki-alltag-Karten: Anti-Buddy-Prompt + Kürbis-Porträt",
+    type: "new",
+    categories: [],
+    newSkillIds: [],
+    extendedSkillIds: [],
+    sources: [
+      { kind: "manual", channel: "Tages-Recherche AI for Beginners (Chat), 28.10.2026" },
+      { kind: "web", channel: "PCWorld", url: "https://www.pcworld.com/article/3270796/one-prompt-made-chatgpt-claude-and-gemini-stop-acting-like-my-buddy.html" },
+      { kind: "web", channel: "Office Watch", url: "https://office-watch.com/2026/ai-carved-pumpkin-from-photo/" },
+    ],
+    notes:
+      "Erster Karten-Nachschub nach dem Relaunch — und das neue Auswahl-Verfahren in Aktion: Beide Karten stammen aus der Tages-Recherche vom 28.10. und wurden vom User dort ausdrücklich als gut markiert (Wochenkorb). Anti-Buddy (#6, Praxis, zeitlos) ist die deutsche Kompakt-Fassung der PCWorld-Anweisung vom 27.10.2026 (Veröffentlichungsdatum bei der Prüfung korrigiert, der Worker-Entwurf sagte 28.10.); Kürbis-Porträt (#5, News, 27.10.2026) trägt die Technik als bleibenden Wert, die Halloween-Verpackung aber als Ablaufdatum: Die note verweist auf die Altern-Regel, nach Halloween als Technik-Karte umrahmen oder entfernen. Startseiten-Block und Cmd+K-Suche lesen kiAlltagItems direkt, deshalb keine weiteren Dateien angefasst — der Relaunch hat sich als wartungsarm erwiesen.",
+  },
+  {
+    commit: "d48928c",
+    title: "Consumer-Rubrik /ki-alltag wieder eingeführt — 4 Start-Karten",
+    type: "new",
+    categories: [],
+    newSkillIds: [],
+    extendedSkillIds: [],
+    sources: [
+      { kind: "manual", channel: "Tages-Recherche AI for Beginners (Chat), 25./26.10.2026" },
+      { kind: "web", channel: "Tech Insider", url: "https://tech-insider.org/best-ai-chatbot-app-iphone-android-2026/" },
+      { kind: "web", channel: "One Prompt a Day", url: "https://www.onepromptaday.com/" },
+      { kind: "web", channel: "FreeTier Kits (Telegraph)", url: "https://telegra.ph/AI-at-Work-for-Non-Tech-People-A-7-Day-Starter-Plan-10-25" },
+    ],
+    notes:
+      "RELAUNCH der in 76e9320 abgewickelten Rubrik — auf ausdrücklichen Wunsch des Users: Die Rubrik mache die Seite lebendiger und gebe Besuchern einen Grund, sie zu speichern und wiederzukommen. Der dokumentierte Abwicklungsgrund wird diesmal an der Wurzel adressiert: kiAlltag.ts hatte Sorgfaltsregeln (Datum, Quelle), aber keinen Relevanzfilter. Neu sind Regel 5 (Auswahlregel: nur News mit Datum und Quelle, zeitlose Praxis-/Fundus-Tipps oder Vergleiche/Einstiegs-Guides mit Stand-Datum, die bei Neuauflage aktualisiert statt dupliziert werden; reine Tages-Trends nur, wenn sie eine Technik oder einen Mythos erklären), Regel 6 (Wiederkehr-Test: Hilft die Karte einem Einsteiger in zwei Wochen noch?) und Regel 7 (Altern: News-Karten werden bei jedem Rubrik-Update geprüft, Veraltetes wird aktualisiert oder entfernt). Der Startseiten-Kasten von damals, der Besucher vom Kernthema wegführte, kommt NICHT zurück; stattdessen ein klar getrennter Block „KI im Alltag“ unterhalb der Skill-Liste. Startbestand 4 Karten, alle aus der laufenden Tages-Recherche und dort bereits an den Quellen geprüft: App-Vergleich inkl. 10-Minuten-Selbsttest (News, Stand 25.10.2026 — vom User ausdrücklich zur direkten Übernahme bestimmt), 7-Tage-Starterplan (Praxis), RISEN-Formel (Praxis), BAB-Formel (Fundus). Technik: Seite und Daten-Schema aus der Git-Historie (Stand 2df7e4c) wiederhergestellt, nginx-301 aus 9284dd9 entfernt (der Pfad fällt wieder in den SPA-Fallback), kiAlltag.ts erneut in TRACKED_PATHS des History-Generators. Die Einträge zu #70–#74 bleiben als Beleg stehen.",
+  },
+  {
     commit: "1ea9d62",
     title: "20-Claude-Code-Tricks-Video — 5 neue Skills (#84–#88)",
     type: "new",
@@ -238,11 +323,11 @@ export const importHistory: ImportEntry[] = [
     type: "refactor",
     sources: [{ kind: "manual" }],
     notes:
-      "Audit Item #9 teilerledigt: HEALTHCHECK alle 30s via wget-Spider, OCI-Labels fuer Maintainability. nginx-unprivileged-Migration + Digest-Pins als Followup im Dockerfile-Footer dokumentiert (bedingen Coolify-Side-Changes).",
+      "Audit Item #9 teilerledigt: HEALTHCHECK alle 30s via wget-Spider, OCI-Labels für Maintainability. nginx-unprivileged-Migration + Digest-Pins als Followup im Dockerfile-Footer dokumentiert (bedingen Coolify-Side-Changes).",
   },
   {
     commit: "86f674d",
-    title: "Sprint F: Tier-Badge fuer Color-blind",
+    title: "Sprint F: Tier-Badge für Color-blind",
     type: "refactor",
     sources: [{ kind: "manual" }],
     notes:
@@ -262,7 +347,7 @@ export const importHistory: ImportEntry[] = [
     type: "refactor",
     sources: [{ kind: "manual" }],
     notes:
-      "Beide Skills hatten faktisch kaputte nextStep-Befehle: #13 ohne mkdir -p, #36 ohne https://-Praefix. Audit-Finding #8 (Daten-Drift) loeste das Symptom, jetzt sind nextStep + installCommand identisch und beide funktional.",
+      "Beide Skills hatten faktisch kaputte nextStep-Befehle: #13 ohne mkdir -p, #36 ohne https://-Praefix. Audit-Finding #8 (Daten-Drift) löste das Symptom, jetzt sind nextStep + installCommand identisch und beide funktional.",
   },
   {
     commit: "392a05f",
@@ -279,7 +364,7 @@ export const importHistory: ImportEntry[] = [
     type: "refactor",
     sources: [{ kind: "manual" }],
     notes:
-      "SkillCard + TldrCard keyboard-accessible (role=button, tabIndex, Enter/Space-Handler, aria-expanded/controls, focus-visible). CopyButton mit aria-label + visually-hidden live-region fuer Screen-Reader. MotionConfig reducedMotion=user. Install-Trigger mit aria-haspopup=dialog.",
+      "SkillCard + TldrCard keyboard-accessible (role=button, tabIndex, Enter/Space-Handler, aria-expanded/controls, focus-visible). CopyButton mit aria-label + visually-hidden live-region für Screen-Reader. MotionConfig reducedMotion=user. Install-Trigger mit aria-haspopup=dialog.",
   },
   {
     commit: "5455ee1",
@@ -615,5 +700,140 @@ export const importHistory: ImportEntry[] = [
     ],
     notes:
       "Direct-Mode, 0 NEW / 2 EXTEND. Quelle = SKAILE-Landingpage zu Anthropics financial-services-Toolkit, ~95% Duplikat: alle 10 Agents stehen namentlich in #43, Daten-Connectors in #48, Install-Flow in #43/#56. Zwei echte Neuheiten extrahiert: (1) #44 um /screen (Aktien-Universum-Screening) + /morning-note (Tages-Report aus News+Filings) ergänzt — vorher nur /dcf /comps /earnings /ic-memo; description neu strukturiert (~374 Zeichen), nextStep zeigt jetzt die neuen Commands. (2) #43 warning ergänzt ('Analyse-Entwürfe zur menschlichen Freigabe, kein Kauf, keine Transaktionen, kein Anlage-/Steuer-/Rechtsrat') — das ist die Headline-Botschaft der Seite ('Analysten, die nie für dich kaufen'); #43-description war schon über 450 Zeichen, daher Caveat bewusst als warning-Feld statt Description-Extend. Konsolidierungs-Regel statt neuem Skill (ein eigener Toolkit-Skill wäre Near-Duplikat von #43). Naming-Diskrepanz vermerkt+NICHT übernommen: Seite nennt Marktplatz-Target '@claude-for-financial-services' + einen 'core financial-analysis'-Pflicht-Schritt, unsere Skills nutzen '@financial-services' — dritte-Quelle-Marketing, ohne anthropics/financial-services-Repo-Zugriff nicht verifizierbar, bestehende Install-Commands daher unangetastet. Kein TL;DR-Change (15/15 voll). Anmerkung zur Quelle: kein Injection-Pattern, sauberer Marketing-Funnel zur SKAILE Academy.",
+  },
+  {
+    commit: "d82be74",
+    title: "Externes Review — Fixes & Transparenz",
+    type: "meta",
+    categories: [],
+    newSkillIds: [],
+    extendedSkillIds: [],
+    sources: [{ kind: "manual" }],
+    notes:
+      "Externes Agenten-Review (Muse) mit 5 Schwächen + Mobil-Hinweis. Realitätsabgleich zuerst: 4 Claims bestätigt, 2 widerlegt. BESTÄTIGT + gefixt: (1) Datums-Drift — Footer hardcodeten 4x 'Stand: Mai 2026' gegen das automatische __BUILD_DATE__-Badge; neue Single Source client/src/lib/siteDate.ts speist beide. (2) Badge-Overflow — exakt die zwei zweistelligen Schritt-Nummern 4-10/4-11 sprengten den fixen w-7-Kreis und lasen sich als lose Ziffern vor der Überschrift; min-w-7 + px-1.5 löst es. Reviewer sagte 'zwei Level-4-Schritte', der Datenabgleich ergab exakt zwei zweistellige IDs im ganzen Guide — Claim war präzise. (3) Copy-Button ohne Befehl — nicht einer, sondern VIER Steps (3-4, 3-6, 4-1, 4-6) haben Commands aus reinen Kommentarzeilen; Label jetzt via isExecutableCommand() inhaltsabhängig. (4) Preise ohne Datum/Quelle — PriceDisclosure an Rechner + Vergleichstabelle; Datum NICHT erfunden, sondern aus git log der Preiswerte (18.05.2026). (5) Ranking ohne Methodik — details-Box mit Tier-Kriterien, Aufnahme-Filter, Nie-Löschen-Regel; bewusst OHNE Aussagen zu bezahlten Platzierungen/Affiliate, da aus dem Repo nicht verifizierbar. WIDERLEGT: '+2mehr ohne Leerzeichen' — kompiliertes Bundle zeigt children:[`+`,n,` mehr`], Space vorhanden; JSX trimmt nur über Zeilengrenzen, hier steht alles in einer Zeile. 'Level 4 zu dünn' — Level 4 hat 11 Steps vs. 9/7/8 der anderen, ist also das dickste Level; wahrer Kern war Punkt (3), der gefixt wurde. BONUS-FUND außerhalb des Reviews: kaputter Copy-Befehl auf /financial-analyst ('anthropicis/' statt 'anthropics/') plus veralteter Marketplace-Name — laut importHistory-Eintrag zu Run 1 wurde genau dieser Pfad schon einmal korrigiert, aber nur in skills.ts; die Seite wurde damals übersehen. Klärt nebenbei die in PR #53 offengelassene Namensfrage: anthropics/financial-services + @financial-services ist der Projektstand. OFFEN (bewusst nicht angefasst): die Preiswerte selbst sind ~4 Monate alt und listen Opus 4.7/Haiku 3.5, während skills.ts bereits Opus 4.8 und Fable 5 führt — Aktualisierung braucht verifizierte Zahlen, nicht geratene. Mobil nicht getestet, daher auch nicht behauptet.",
+  },
+  {
+    commit: "dc6e424",
+    title: "Modellpreise korrigiert — Opus war 3x zu hoch",
+    type: "refactor",
+    categories: ["Kosten-Hack"],
+    newSkillIds: [],
+    extendedSkillIds: [],
+    sources: [{ kind: "manual" }],
+    notes:
+      "Folge-Arbeit zum externen Review (Commit d82be74): dort wurde nur der Preisstand ausgewiesen, jetzt sind die Werte selbst korrigiert. Der Rechner listete Opus 4.7 mit $15/$75 pro 1M Tokens — die Opus-Klasse kostet $5/$25, die Seite überschätzte Opus-Kosten also um Faktor 3. Bitter: die korrekte Zahl stand längst im Repo, in der warning von Skill #102 ('Opus 4.8 = 5 USD/1M Input, 25 USD/1M Output') — nur der Rechner hatte sie nie bekommen. Quelle der neuen Werte: die verbindliche claude-api-Referenz-Skill (Stand 2026-06-24); anthropic.com/pricing war per EGRESS_BLOCKED nicht erreichbar, deshalb ist PRICE_AS_OF ehrlich auf den 24.06.2026 gesetzt und nicht auf heute. Tabelle auf die aktuelle Generation: Opus 5 $5/$25, Sonnet 5 $2/$10, Haiku 4.5 $1/$5, Kimi K2.6 unverändert $0.60/$2.50 (Drittanbieter, in der Offenlegung jetzt als Nicht-Anthropic-Preis gekennzeichnet — dafür habe ich keine unabhängige Quelle). Zwingend mitgezogen, sonst wäre die Seite kaputt: der Default des Rechners matcht das Modell PER NAMEN (useState('Claude Sonnet 4.6')) — ohne Update hätte kein Chip mehr gehighlightet. Ebenso Empfehlungsbox + Kurzbeschreibung. Der Kimi-Vergleich musste neu gerechnet werden: '5x Input / 6x Output' galt gegen Sonnet 4.6, gegen Sonnet 5 sind es 3,3x/4x — auf '3x/4x' korrigiert. Die Spar-Karten rechnen über Array-Indizes ([0] Opus, [1] Sonnet, [3] Kimi), Reihenfolge daher bewusst beibehalten, sie aktualisieren sich selbst. skills.ts #53 NICHT angefasst: dessen name nennt '5x', aber die description ankert explizit auf Sonnet 4.6 und bleibt damit korrekt — und Skill-Namen zu ändern bricht Progress-Tracking. Bewusst nicht angefasst: ClaudeDesign.tsx (behauptet höhere Bild-Fidelity von 4.7 gegenüber 4.6 — versions-spezifisch, für Opus 5 nicht verifizierbar) und FinancialAnalyst.tsx (dokumentiert den Trading-Stack aus Skill #46). Home.tsx: Modell-Empfehlung generationsneutral formuliert, damit sie nicht erneut veraltet.",
+  },
+  {
+    commit: "65cb622",
+    title: "Preise gegen offizielle Quelle verifiziert",
+    type: "meta",
+    categories: ["Kosten-Hack"],
+    newSkillIds: [],
+    extendedSkillIds: [],
+    sources: [
+      {
+        kind: "docs",
+        channel: "Anthropic Pricing Docs",
+        url: "https://platform.claude.com/docs/en/about-claude/pricing",
+      },
+    ],
+    notes:
+      "Abschluss der Preis-Kette (d82be74 Preisstand ausgewiesen, dc6e424 Werte korrigiert, jetzt verifiziert). Der User hat die Netzwerk-Policy auf Custom umgestellt, damit war die offizielle Doku erstmals direkt abrufbar. LEHRE FÜR KÜNFTIGE RUNS: die Policy greift SOFORT, ohne neue Session — meine ursprüngliche Annahme (Egress werde beim Session-Start als Snapshot provisioniert) war falsch, das Gateway wertet live aus. Nach einer Policy-Änderung also einfach erneut probieren statt auf Neustart zu verweisen. Zweite Lehre: WebFetch meldete weiterhin EGRESS_BLOCKED, während curl bereits durchkam — WebFetch ist eine eigene Schicht mit 15-Min-Cache, bei Zweifel curl als Gegenprobe nutzen. Dritte Lehre: www.anthropic.com/pricing ist eine 301-Falle auf claude.com/pricing (eigene Domain, nicht auf der Allowlist, curl endete bei HTTP 000). Der brauchbare Weg führt über platform.claude.com bzw. docs.claude.com; die Pricing-Zeile in live-sources.md der claude-api-Skill zeigt auf /docs/en/pricing.md und liefert 404, korrekt ist /docs/en/about-claude/pricing.md. VERIFIKATIONSERGEBNIS: alle Werte aus dc6e424 bestätigt — Opus 5 $5/$25, Sonnet 5 $2/$10, Haiku 4.5 $1/$5. Zusatzfund mit Zeitbezug: der Sonnet-5-Preis $2/$10 war Einführungspreis bis 31.08.2026, laut Doku jetzt Standardpreis, die geplante Erhöhung auf $3/$15 zum 01.09.2026 entfällt — unsere Zahlen stimmen also auch nach dem Stichtag. PRICE_AS_OF daher von der gecachten 24.06.2026 auf den heutigen, echt verifizierten Stand gezogen und der Quellen-Link auf die kanonische Doku umgehängt. Kimi K2.6 bleibt unverändert und weiter als Drittanbieter-Preis gekennzeichnet — dafür gibt es hier keine Quelle. Fable 5.1 ($10/$50) bewusst NICHT in den Rechner aufgenommen: wäre eine fünfte Tabellenspalte und der User hat es nicht angefragt.",
+  },
+  {
+    commit: "8589daa",
+    title: "Fable 5.1 im Rechner + Index-Kopplung entschärft",
+    type: "refactor",
+    categories: ["Kosten-Hack"],
+    newSkillIds: [],
+    extendedSkillIds: [],
+    sources: [
+      {
+        kind: "docs",
+        channel: "Anthropic Pricing Docs",
+        url: "https://platform.claude.com/docs/en/about-claude/pricing",
+      },
+    ],
+    notes:
+      "Auf User-Wunsch Claude Fable 5.1 ($10/$50 pro MTok) in den Token-Rechner aufgenommen — die Frage stand seit dc6e424 offen, damals bewusst nicht gemacht wegen der fünften Tabellenspalte. Preis stammt aus demselben verifizierten Abruf wie 65cb622, PRICE_AS_OF bleibt daher korrekt beim 10.09.2026. WICHTIGER ALS DER EINTRAG SELBST war der Fix davor: die Einspar-Karten lasen die Modelle über feste Array-Indizes (costCalculation[0] Opus, [1] Sonnet, [3] Kimi). Fable gehört preislich an Position 0 — ein bloßes Einfügen hätte alle drei Karten still falsch rechnen lassen: kein Crash, kein TypeScript-Fehler, nur falsche Prozentwerte, die niemandem auffallen. Ersetzt durch savingsBetween(from, to) mit Namens-Lookup und Guard gegen Division durch Null. Dieselbe Klasse Falle war schon zweimal aufgetaucht (Default-Auswahl matcht per Namen, siehe dc6e424), deshalb jetzt Modellnamen als Konstanten MODEL_FABLE/OPUS/SONNET/HAIKU/KIMI an allen drei Lookup-Stellen. Dazu vierte Einspar-Karte 'Fable -> Opus' (Grid auf md:grid-cols-4, mobil 2x2) und eine Fable-Zeile in der Empfehlungsbox. Qualitäts-Spalte gestaffelt: Fable 'Maximal', Opus 'Höchste', Sonnet 'Sehr hoch' — vorher trug Opus 'Höchste' allein. Tabelle hat jetzt 5 Modellspalten, liegt aber in overflow-x-auto, mobil also scrollbar statt gequetscht.",
+  },
+  {
+    commit: "25ac4d8",
+    title: "Skaile-Sweep — 9 neue Skills (#109-#117)",
+    type: "new",
+    categories: ["Kosten-Hack", "Plugin"],
+    newSkillIds: [109, 110, 111, 112, 113, 114, 115, 116, 117],
+    extendedSkillIds: [],
+    sources: [
+      { kind: "web", channel: "SKAILE / Sebastian Kauffmann", url: "https://skaile.de" },
+      { kind: "manual", channel: "Prompt-Sammlung (PDF, User-Upload)" },
+    ],
+    notes:
+      "Erster Multi-Quellen-Sweep statt Einzel-Import. METHODE, die sich bewährt hat und wiederverwendet werden sollte: (1) Subdomain-Discovery per curl-Probe statt Raten — ergab 11 erreichbare skaile.de-Seiten, die NICHT in dieser History stehen; (2) automatisierte Triage statt 350 KB blind lesen — Identifikatoren (Slash-Commands, Install-Befehle, GitHub-Repos) je Seite extrahieren und gegen skills.ts greppen, was matcht ist Duplikat. Damit fielen 6 Seiten (design, projekte, prompt, code, memory, security) plus agents sofort als vollstaendig abgedeckt heraus, übrig blieben 3 ergiebige (skills, cli, start). Zwei Fehltreffer der Triage manuell korrigiert: 'docx' und 'xlsx' matchten gegen unrelated Kontexte (Projects-Knowledge-Files in #91, .xlsx-Output in #44) — die offiziellen Plugins waren tatsächlich NICHT drin. HARD-DON'T GEGRIFFEN: planning-with-files wird in der Quelle als 'Manus-Style' beschrieben, im Skill-Text funktional umformuliert. ABWEICHUNGEN vom Dry-Run-Plan, dem der User zugestimmt hatte: webapp-testing aus dem Dokument-Plugin-Sammelskill herausgelöst (es testet Browser-Apps, wäre dort falsch etikettiert) daher 9 statt 8 Skills; claude-squad auf T4 statt T3 nach Entscheidungsbaum (Installation nötig + nicht für jeden relevant, da Agent View #54 eingebaut). Context7 mit Vorsicht: die Quelle empfiehlt die MCP-Variante, guide.ts empfiehlt CLI+Skill als token-sparsamer — beides steht jetzt im Skill, MCP als verifizierter Command, CLI als Hinweis in installNote. PDF-QUELLE überwiegend verworfen: von 15 Prompts nur 2 aufgenommen (Human Prompt floss in #113, Truth Prompt wurde #117), weil God Mode und Absolute Mode mit ultrathink #50 und /effort #60 native Entsprechungen haben und der Rest Consumer-Chat-Prompts ohne Claude-Code-Bezug sind. Der vom User separat gepastete Selbstreflexions-Prompt wurde NICHT aufgenommen und als Scope-Frage an ihn zurückgespielt (würde eine neue Kategorie nötig machen). OFFEN: 2 Extends aus dem Sweep nicht umgesetzt, weil der User nur die 'starken Kandidaten' freigegeben hat — #10 um EveryInc/compound-engineering-plugin, #20 um coleam00/second-brain-skills. TL;DR-Kandidat ccusage hätte Score 10/10 (Command +3, für jeden relevant +3, spart messbar +2, unter 1 Min +2) und würde Higgsfield (Score ~3/10, Marketing-Nische) verdrängen — bewusst NICHT eigenmaechtig rotiert, dem User zur Entscheidung vorgelegt.",
+  },
+  {
+    commit: "8dbcee4",
+    title: "Neue Seite /ki-alltag — Consumer-KI für Einsteiger",
+    type: "new",
+    categories: [],
+    newSkillIds: [],
+    extendedSkillIds: [],
+    sources: [
+      { kind: "manual", channel: "Inhaltspaket 10.–13.09.2026 (User-Paste)" },
+      { kind: "docs", channel: "OpenAI Release Notes", url: "https://help.openai.com/en/articles/6825453-chatgpt-release-notes" },
+      { kind: "docs", channel: "Anthropic — Fable 5.1 / Mythos 5.1", url: "https://www.anthropic.com/claude-fable-and-mythos-5-1" },
+      { kind: "web", channel: "9to5Google", url: "https://9to5google.com" },
+    ],
+    notes:
+      "ERSTER IMPORT, DER NICHT IN skills.ts LANDET. Das Paste enthielt 18 Themen (die Checkliste der Vorlage sprach von 15 — Zählfehler der Quelle), durchweg Consumer-KI: ChatGPT-Selfies, Gemini-Windows-App, Nebeneinkünfte-Prompts. Step 3 der Pipeline verwirft 'Allgemein-AI' ausdrücklich, und das Schema hat weder Datums- noch Quellen-URL-Feld; die Vorlage forderte aber genau beides plus Markdown-Links (die Seite rendert kein Markdown, {skill.description} ist Plaintext). Statt die Regeln zu brechen: eigene Datendatei kiAlltag.ts + eigene Seite, vom User nach Vorlage der vier Optionen so entschieden. Damit ist auch die in 25ac4d8 offen zurückgespielte Scope-Frage zum Selbstreflexions-Prompt beantwortet — er lebt jetzt hier als Fundus-Tipp (#16), nicht als Skill. FAKTENCHECK ergab 5 veröffentlichungsrelevante Fehler in der Vorlage: Fable 5.1 wurde als 'Version mit weniger Sicherheitsfiltern' beschrieben, was Mythos 5.1 ist (Restricted Access für geprüfte Cyber-/Life-Science-Organisationen) — Fable ist genau die Variante MIT vollen Safeguards; Gemini-Seitenleiste betrifft Workspace-Kunden statt Google AI Pro/Ultra; Gemini Spark fehlt in der Windows-App generell, nicht nur im EWR; Daily Brief ist US- und englisch-only, für die deutsche Zielgruppe also unbrauchbar ohne Hinweis; CarPlay kann keine Geräte-Funktionen steuern ('Nachrichten diktieren' war falsch). Dazu drei Datumsabweichungen (Images 2.5 und Daily Brief je 08.09., Seitenleiste ab 02.09.) und die Quelle 'RuntimeWire' mit null Suchtreffern, ersetzt durch OpenAIs eigene Release Notes. 11 von 18 Themen kamen mit 'Quelle: –' an; für 10 davon ließen sich echte Primärquellen finden, die geforderten '[Quelle einfügen]'-Platzhalter waren daher nirgends nötig. Ein Merge: 'Geheim-Codes' (12.09.) und '7 Steuerwörter' (13.09.) beschrieben dasselbe Thema mit gegenläufigem Tenor — jetzt eine Karte, die beides ehrlich auflöst (keine offiziellen Codes, aber klare Anweisungen wirken). Redaktionsregeln stehen als Kommentar im Kopf von kiAlltag.ts: News nur mit Datum UND verlinkter Quelle, fehlende Quelle wird gelb sichtbar gemacht, nie erfunden.",
+  },
+  {
+    commit: "db548ea",
+    title: "ki-alltag: Quellen-Zusage gefixt + 3 Praxis-Tipps",
+    type: "extend",
+    categories: [],
+    newSkillIds: [],
+    extendedSkillIds: [],
+    sources: [
+      { kind: "manual", channel: "Recherche-Paket 14.09.2026 (User-Paste, Agentic-AI-Lauf)" },
+      { kind: "web", channel: "the decoder", url: "https://the-decoder.de/openai-gibt-prompting-tipps-für-gpt-5-5-besser-von-grund-auf-neu-starten/" },
+    ],
+    notes:
+      "Zwei Dinge in einem Commit. ERSTENS eine Selbstkorrektur am Vorgänger-Import: Karte #10 (1980er-Foto-Trend) lief als kind: news mit sources: [] — die Seite verspricht dem Leser im Info-Kasten aber ausdrücklich, dass News datiert sind UND mindestens eine verlinkte Quelle haben, und die Redaktionsregel im Dateikopf sagt dasselbe. Der PR-Text von #70 behauptete ebenfalls '10 News, je mindestens eine verlinkte Primärquelle' — korrekt waren 9 von 10. Gefunden beim Routine-Check einen Tag nach dem Merge, per Skript über alle Items statt per Durchlesen (grep auf kind==news ohne url). LEHRE: Die Redaktionsregeln stehen als Prosa im Dateikopf, werden aber von nichts erzwungen. Ein Gate analog check-content-safety.mjs (news braucht date + mindestens eine source-URL; zeitlose Tipps dürfen kein date tragen) wäre die eigentliche Lösung und ist NICHT umgesetzt — bewusst nicht eigenmächtig, weil es CI-Konfiguration anfasst. Beim nächsten Anlass vorschlagen. ZWEITENS Content: Recherche-Paket mit 11 Themen geprüft, 3 übernommen (#18 kürzer prompten, #19 Premortem, #20 Dateien erzeugen), 8 verworfen. BEFUND ZUR QUELLE, relevant für künftige Lieferungen aus derselben Pipeline: Das Paket kündigte bei 4 von 5 Themen des ersten Laufs 'kopierfertige Vorlage' an und lieferte an der Stelle keinen Text — die Prompts fehlten schlicht. Alle 5 Quellen-Links waren Instagram/Threads hinter Login-Wänden (vom Lieferanten selbst offengelegt, von uns nachgetestet: nicht abrufbar). Von den zwei als 'verifiziert' markierten Quellen des zweiten Laufs hielt nur eine der Prüfung stand: der the-decoder-Artikel existiert, stammt aber aus April 2026 statt aus dieser Woche, behandelt GPT-5.5 statt der seit 03.09. aktuellen Generation und richtet sich an Entwickler mit Legacy-Prompt-Stacks — also genau das Publikum, das diese Seite ausschließt. Als News wäre er dreifach falsch etikettiert; als zeitloser Praxis-Tipp mit sichtbarem Einschränkungshinweis trägt er. Microsoft Prompt Coach ebenfalls echt, aber seit Januar 2026 dokumentiert, also auch keine Neuigkeit. Der Lieferant meldete zudem selbst, der 18-Uhr-Lauf sei doppelt gelaufen (Berlin + London) — erklärt die Überlappung beider Hälften. INHALTLICH INTERESSANT: #18 widerspricht dem Rest des Pakets und teilweise unseren eigenen langen Vorlagen (#12, #13). Deshalb bewusst aufgenommen und in der note von #18 als 'kurze Schwester' der Delegier-Formel eingeordnet statt als Gegensatz — sonst stünden zwei Karten gegeneinander, ohne dass der Leser weiß, welcher er folgen soll. `unverified` deckt ab jetzt auch den Fall 'Quelle vorhanden, trägt aber nur eingeschränkt'; Feld-Kommentar und Leser-Zusage entsprechend nachgezogen.",
+  },
+  {
+    commit: "297640b",
+    title: "TL;DR-Rotation ccusage + 2 Extends",
+    type: "extend",
+    categories: ["Workflow", "Setup"],
+    newSkillIds: [],
+    extendedSkillIds: [10, 20],
+    sources: [{ kind: "web", channel: "SKAILE / Sebastian Kauffmann", url: "https://skaile.de" }],
+    notes:
+      "Nachtrag zum Sweep 25ac4d8: der User hatte damals nur die 'starken Kandidaten' freigegeben, die zwei Extends und die TL;DR-Rotation blieben offen und wurden jetzt ausdrücklich nachgezogen. ERSTE ECHTE TL;DR-ROTATION seit Einführung des Hard Caps — das Array stand bei 15/15, also musste etwas weichen. ccusage (#109) mit Score 10/10 (kopierbarer Command +3, für jeden Claude-Code-Nutzer relevant +3, spart messbar +2, unter 1 Min umsetzbar +2) verdrängt Higgsfield mit ~3/10 (Marketing-Nische, kein Alltags-Command, spart nichts). Wichtig und regelkonform: Skill #40 Higgsfield bleibt unverändert im Haupt-Array, er fällt nur aus der TL;DR-Auswahl — kein Löschen, kein Progress-Bruch. EXTEND-STRATEGIE unterschiedlich, weil der Spielraum es vorgab: #10 hatte nur 156 Zeichen, dort wurde die description nach Kontext-Problem-Lösung-Konkret neu geschrieben (343 Zeichen) und das Compound-Engineering-Plugin als automatische Alternative zur handgepflegten CLAUDE.md eingebaut, inklusive nextStep, installCommand und installNote. #20 dagegen lag bei 447/450 Zeichen, also praktisch am Cap — die Regel 'nicht extenden wenn kein Spielraum' griff, die description blieb unangetastet und coleam00/second-brain-skills wurde stattdessen als installCommand + installNote ergaenzt, die #20 bisher überhaupt nicht hatte. Nebeneffekt: #20 bekommt damit zum ersten Mal einen Install-Button. Kein neuer Skill, Zähler bleibt 117. Weiterhin offen und bewusst nicht angefasst: der Selbstreflexions-Prompt aus der User-PDF (Scope-Frage, bräuchte eine neue Kategorie) sowie zwei versions-spezifische Opus-4.7-Aussagen in ClaudeDesign.tsx und FinancialAnalyst.tsx, die ohne Verifikation nicht umgeschrieben werden.",
+  },
+  {
+    commit: "76e9320",
+    title: "/ki-alltag abgewickelt, 4 Skills übernommen",
+    type: "refactor",
+    categories: ["Best Practice", "Skill"],
+    newSkillIds: [118, 119, 120, 121],
+    extendedSkillIds: [81],
+    sources: [{ kind: "manual", channel: "Zielgruppen-Klärung mit dem User" }],
+    notes:
+      "RÜCKBAU EINES EIGENEN IMPORTS. Vorgeschichte: 8dbcee4 legte /ki-alltag an, weil ein geliefertes Inhaltspaket durchweg Consumer-KI enthielt und nicht ins Skill-Schema passte. Ich hatte damals vier Optionen angeboten und 'eigene Seite' empfohlen — falsch. Ich habe die Fremdheit des Materials als Formatproblem behandelt (News brauchen Datum und Quelle, Skills haben keine Felder dafür) und ihr ein Zuhause gebaut, statt die Vorfrage zu stellen, ob es überhaupt auf diese Seite gehört. Die richtige der vier Optionen wäre 'nur die 3-4 passenden Skills' gewesen; genau dorthin kommen wir jetzt, eine Woche und zwei PRs später. AUSLÖSER: Der User äußerte Zweifel an meiner Wochenrecherche (5 Fundstücke: ChatGPT in Word, Siri iOS 27, One Claude, Gemini Notebook, Sprachmodus) und nannte seine Zielgruppe explizit 'Beginner, die mit dem Coden anfangen wollen'. Gegen diesen Maßstab half 1 von 5 Funden, und keiner ließ sich in eine der 9 skills.ts-Kategorien einordnen. DIAGNOSE, die allgemein gilt: Wenn sich Inhalt in keine Kategorie einsortieren lässt, ist das das Signal, dass er nicht dazugehört — nicht ein Mangel der Kategorienliste. kiAlltag.ts hatte Sorgfaltsregeln (Datum, Quelle, ehrliche Kennzeichnung) aber KEINEN Relevanzfilter; skills.ts hat beides. Fehlender Relevanzfilter plus wöchentliche Zulieferung produziert zuverlässig Drift. MIGRATION: 4 von 20 Karten überlebten den Filter 'hilft jemandem, der anfängt zu coden', alle für Claude Code neu formuliert statt kopiert. Zwei Abgrenzungen beim Schreiben: #118 gegen #117 Truth Prompt (erfundene Fakten vs. fehlender Widerspruch zum eigenen Vorschlag) und #119 gegen #107 grill-me (Zero-Setup-Formel vs. installiertes Paket, Abstraktions-Mismatch laut Entscheidungsmatrix = NEW statt EXTEND). Der Tutor-Prompt wurde NICHT eigener Skill, sondern EXTEND von #81 Code-Coach — Near-Dublette. Die 16 verworfenen: Foto-Trends, Büro-Software, Nebeneinkünfte, Consumer-News. NEBENBEFUND: Der Startseiten-Kasten 'Du programmierst nicht? Dann starte bei KI im Alltag' war das Schlimmste am Ganzen — eine Tür auf der Startseite, die Besucher vom Kernthema wegführte. importHistory-Einträge zu #70/#71 bleiben absichtlich stehen, sie sind der Beleg.",
+  },
+  {
+    commit: "9284dd9",
+    title: "ki-alltag-Redirect + Skill #122 (zwei Claude-Modi)",
+    type: "new",
+    categories: ["Best Practice"],
+    newSkillIds: [122],
+    extendedSkillIds: [],
+    sources: [
+      { kind: "web", channel: "TechCrunch", url: "https://techcrunch.com/2026/09/16/anthropic-merges-claude-chat-and-cowork-in-one-interface/" },
+    ],
+    notes:
+      "Zwei Nachzügler zum Rückbau in 76e9320. ERSTENS der Redirect: /ki-alltag lief eine Woche lang in die 404. Jetzt 301 auf die Startseite über zwei exakte location-Blöcke. Die Wahl exaktes Match statt Prefix hat zwei Gründe, beide im nginx.conf-Kommentar festgehalten: höchste Priorität in nginx (greift vor dem SPA-location /) und keine Kollateraltreffer wie /ki-alltag-archiv. WICHTIG für künftige Arbeit an der Datei: Der bestehende Kommentar zu /secret-import-history warnt, dass ein location-Block dort NICHT greift, weil try_files einen internen Redirect auf /index.html macht, der das location-Matching erneut durchläuft. Das gilt für den Redirect-Fall NICHT — `return` antwortet sofort, try_files kommt gar nicht zum Zug. Die beiden Fälle sehen ähnlich aus und verhalten sich gegensätzlich. Nicht nur strukturell geprüft, sondern nginx-light installiert und echt getestet (IPv4-Variante auf Port 8099 gegen das gebaute dist/): /ki-alltag und /ki-alltag/ liefern 301 auf /, /ki-alltag-archiv bleibt 200, übrige Routen unverändert. Ein kaputtes nginx.conf nimmt beim Deploy die ganze Seite mit — deshalb der Aufwand. ZWEITENS Skill #122: der einzige von 5 Funden der Wochenrecherche, der den neuen Relevanzfilter übersteht (die anderen 4: ChatGPT in Word, Siri iOS 27, Gemini Notebook, ChatGPT-Sprachmodus — alle ohne Bezug zum Coden). Anlass war die Zusammenführung von Chat und Cowork, aber bewusst OHNE Datum und Rollout-Stand formuliert: Die Meldung veraltet, die Frage 'wo findet Coden eigentlich statt' nicht. Adressiert den häufigsten Anfängerfehler — im Chat programmieren und Code hin- und herkopieren statt claude im Projektordner zu starten. METHODISCH festhalten: Die Wochenrecherche lief diesmal OHNE Zielgruppen-Filter und produzierte 4 unbrauchbare von 5 Funden. Mit dem Filter 'hilft jemandem, der anfängt zu coden' wäre die Suche von vornherein schmaler und brauchbarer gewesen. Künftige Rechercheaufträge immer mit diesem Maßstab starten, nicht mit 'was ist neu'.",
   },
 ];
