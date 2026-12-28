@@ -11,16 +11,17 @@ export interface GitCommit {
   files: string[];
 }
 
-export const gitHistoryGeneratedAt = "2026-11-09T19:28:54.688Z";
+export const gitHistoryGeneratedAt = "2026-12-28T10:56:44.952Z";
 
 export const gitHistory: GitCommit[] = [
   {
-    "hash": "24582acaf5173199bb3bb78c046a5da61759c7bb",
-    "shortHash": "24582ac",
-    "date": "2026-11-09T20:28:34+01:00",
+    "hash": "a506bbb0093f7904ced2817bdfe11ad4d5dc8375",
+    "shortHash": "a506bbb",
+    "date": "2026-11-09T21:15:22+01:00",
     "author": "janstarcke",
-    "subject": "feat(content): /ki-alltag – 5 neue Karten vom 09.11.2026 (Tages-PR 3)",
+    "subject": "/ki-alltag: 5 neue Karten vom 09.11.2026 (Tages-PR 3) (#81)",
     "files": [
+      "client/src/data/importHistory.ts",
       "client/src/data/kiAlltag.ts"
     ]
   },
